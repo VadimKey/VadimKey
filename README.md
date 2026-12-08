@@ -1,13 +1,9 @@
 ## Hi there 👋
 
-🔭 I’m currently working on setting up Raspberry Pi web-server and AWS
-
-🌱 I’m currently learning web technologies
-
 💬 Ask me about HFT
 
 ### My github pages
 
+[Mirror of my Telegram channel](https://vadimkey.github.io/xorpingtonian/)
 [Front End Demo](https://vadimkey.github.io/VadimKey/)
-
-[Client-side TODO](https://vadimkey.github.io/VadimKey/todo.html)
+[emacs stuff](https://github.com/VadimKey/emacs)
